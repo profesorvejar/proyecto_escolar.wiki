@@ -1,0 +1,1 @@
+los estudiantes deben conocer este repositorio y para esto desarrollamos algunos ejercicios
